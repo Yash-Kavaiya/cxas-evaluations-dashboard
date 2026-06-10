@@ -49,6 +49,22 @@ Open http://localhost:5000
 
 All data is mocked in-memory and regenerates on restart (perfect for demos & prototyping).
 
+## Screenshots (Playwright E2E Tested)
+
+All screenshots captured using **Playwright CLI** (Chromium, 2x resolution) against the live running Flask app.
+
+### 1. Full Dashboard Overview
+![Dashboard Overview](screenshots/01-dashboard-overview.png)
+
+### 2. Key Metrics Section
+![Metrics Section](screenshots/02-metrics-section.png)
+
+### 3. Recent Evaluation Runs Table
+![Recent Runs](screenshots/03-recent-runs.png)
+
+### 4. Datasets View
+![Datasets View](screenshots/04-datasets-view.png)
+
 ## Project Structure
 
 ```
